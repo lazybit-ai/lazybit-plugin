@@ -23,9 +23,11 @@ description: Improve what the LazyBit AI agent knows — find what visitors ask 
    content in `<main>`, `data-kb-ignore` on the rest of the shell; after the deploy, `learn_pages` with those pages.
 6. A shop on Business or Enterprise can give the agent its product catalogue. Read it with `get_settings` (`area`
    `catalog`) and `list_kb` (`kind` `products`, `with_issues` for products missing a price or a link); `get_stats`
-   (`kind` `catalog`) says how often the agent showed each product. Load or change it with `kb_products`: `load` (a
-   Shopify product export, a Google Merchant feed or LazyBit's template as text, or `source` `feed` for the saved feed
-   link), `upsert` or `remove` for single products. Without `confirm: true` it only shows what would change: show the
+   (`kind` `catalog`) says how often the agent showed each product. Load or change it with `kb_products`: `load` (the
+   shop's product file as text — a Shopify product export or a Google Merchant feed, the format is found from the file —
+   or `source` `feed` for the saved feed link), `upsert` or `remove` for single products. A site has one source: a load
+   from the other one replaces the whole catalogue, so ask the user first; a Shopify export without a currency needs
+   `currency_default`, so ask them which currency. Without `confirm: true` it only shows what would change: show the
    user, and send `confirm: true` only when they agree; a load that would remove many products needs their explicit
    go-ahead first. The feed link and the switch are `update_settings` (`area` `catalog`).
 
