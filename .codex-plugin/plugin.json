@@ -1,6 +1,6 @@
 {
   "name": "lazybit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
   "author": {
     "name": "LazyBit",
@@ -25,7 +25,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "LazyBit",
-    "shortDescription": "AI agent and translation for your website",
+    "shortDescription": "AI agent and site translation",
     "longDescription": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
     "developerName": "LazyBit",
     "category": "Productivity",

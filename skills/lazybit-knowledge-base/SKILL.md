@@ -5,8 +5,10 @@ description: Improve what the LazyBit AI agent knows — find what visitors ask 
 
 # Improve the LazyBit agent's knowledge
 
-1. See what visitors ask: `get_stats` with `kind` `insights` (topics, with a `period`) and `knowledge_base`. Topics where answers
-   went unresolved are the gaps. Conversations themselves stay in the dashboard — you see topics and counts.
+1. See what visitors ask: `get_stats` with `kind` `knowledge_gaps` (on Business: the topics the agent could not fully
+   answer, why, and the next step), `insights` (topics, with a `period`) and `knowledge_base` (questions it could and
+   could not answer). On other plans, topics where answers went unresolved are the gaps. Conversations themselves stay in
+   the dashboard — you see topics and counts.
 2. See what the agent knows: `list_kb` with `kind` `pages` (pages it learned from the site) or `documents`
    (documents added by hand); `read_kb` for one.
 3. Close a gap the best way:
