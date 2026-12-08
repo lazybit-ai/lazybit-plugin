@@ -2,11 +2,27 @@
   "mcpServers": {
     "lazybit": {
       "type": "http",
-      "url": "https://dashboard.lazybit.ai/mcp"
+      "url": "https://dashboard.lazybit.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dashboard.lazybit.ai/oauth/authorize",
+            "tokenUrl": "https://dashboard.lazybit.ai/oauth/token",
+            "registrationUrl": "https://dashboard.lazybit.ai/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     },
     "lazybit-docs": {
       "type": "http",
-      "url": "https://lazybit.ai/docs/mcp"
+      "url": "https://lazybit.ai/docs/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": { "type": "none" }
+        }
+      }
     }
   }
 }

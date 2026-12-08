@@ -57,8 +57,14 @@ Then copy `skills/` to where your client reads skills from.
 
 ## Sign in
 
-The first call to the `lazybit` server opens a LazyBit page in your browser: sign in and click **Allow**.
+The `lazybit` server asks you to sign in once: a LazyBit page opens in your browser, sign in and click **Allow**.
 Owners and admins of a LazyBit account can connect. The `lazybit-docs` server needs no sign-in.
+
+- Claude Code: `/mcp`, then `plugin:lazybit:lazybit` → Authenticate.
+- Codex: accept the sign-in Codex offers after the install, or run `codex mcp login <name>` with the name
+  `codex mcp list` shows for the `lazybit` server.
+- Cursor: connect the `lazybit` server when Cursor asks, or from its MCP settings.
+- Gemini CLI: the first call starts the sign-in; to sign in again, `/mcp auth lazybit`.
 
 ## Skills
 

@@ -9,7 +9,7 @@ This plugin connects your agent to two MCP servers:
 - `lazybit` — the user's LazyBit account. Tools act as the user, on their own sites only. The user signs in
   once in the browser (`/mcp` in Claude Code, or your client's equivalent). Start with `get_setup_plan`.
 - `lazybit-docs` — LazyBit's public guides and plans, no sign-in: `search_lazybit_docs`, `get_lazybit_guide`,
-  `list_lazybit_plans`.
+  `list_lazybit_plans`, and `get_started` (the sign-up link, for a user with no account yet).
 
 Rules that matter:
 
