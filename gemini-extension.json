@@ -1,10 +1,10 @@
 {
   "name": "lazybit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Set up LazyBit's AI agent and Translate on your website from your agent.",
   "contextFileName": "AGENTS.md",
   "mcpServers": {
-    "lazybit": { "httpUrl": "https://dashboard.lazybit.ai/mcp" },
-    "lazybit-docs": { "httpUrl": "https://lazybit.ai/docs/mcp" }
+    "lazybit": { "type": "http", "url": "https://dashboard.lazybit.ai/mcp" },
+    "lazybit-docs": { "type": "http", "url": "https://lazybit.ai/docs/mcp" }
   }
 }

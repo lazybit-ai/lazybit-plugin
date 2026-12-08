@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "lazybit": { "url": "https://dashboard.lazybit.ai/mcp" },
+    "lazybit-docs": { "url": "https://lazybit.ai/docs/mcp" }
+  }
+}

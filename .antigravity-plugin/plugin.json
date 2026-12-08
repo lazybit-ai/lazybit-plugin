@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lazybit",
+  "displayName": "LazyBit",
+  "version": "0.1.2",
+  "description": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
+  "author": {
+    "name": "LazyBit",
+    "url": "https://lazybit.ai"
+  },
+  "homepage": "https://lazybit.ai/connect-ai",
+  "repository": "https://github.com/lazybit-ai/lazybit-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "website",
+    "ai agent",
+    "chatbot",
+    "chat widget",
+    "translation",
+    "localization",
+    "knowledge base",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Set up LazyBit on this site.",
+    "Add our returns policy to the LazyBit agent's knowledge base.",
+    "What did visitors ask the LazyBit agent about this month?"
+  ]
+}
