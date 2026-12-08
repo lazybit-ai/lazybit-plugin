@@ -42,6 +42,22 @@ Until then, connect the two servers below in Cursor's MCP settings.
 gemini extensions install https://github.com/lazybit-ai/lazybit-plugin
 ```
 
+### Antigravity
+
+With the Antigravity CLI:
+
+```bash
+agy plugin install https://github.com/lazybit-ai/lazybit-plugin
+```
+
+Without the CLI, put the plugin into the folder Antigravity reads plugins from, then start a new conversation:
+
+```bash
+git clone https://github.com/lazybit-ai/lazybit-plugin ~/.gemini/config/plugins/lazybit
+```
+
+To use it in one project only, clone it into `.agents/plugins/lazybit` in that project instead.
+
 ### Any other MCP client
 
 ```json
@@ -65,6 +81,8 @@ Owners and admins of a LazyBit account can connect. The `lazybit-docs` server ne
   `codex mcp list` shows for the `lazybit` server.
 - Cursor: connect the `lazybit` server when Cursor asks, or from its MCP settings.
 - Gemini CLI: the first call starts the sign-in; to sign in again, `/mcp auth lazybit`.
+- Antigravity: the sign-in opens in your browser when the `lazybit` server first connects; both servers are
+  listed under **Additional Options (…) → MCP Servers**.
 
 ## Skills
 

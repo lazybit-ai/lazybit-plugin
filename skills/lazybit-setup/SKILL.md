@@ -20,11 +20,16 @@ For questions about how LazyBit works, search the `lazybit-docs` server (`search
    `data-kb-ignore` on the rest of the shell (header search, footer text, live counters, ads, newsletter boxes).
    Then mark up the pages as the guides describe: `data-agent-ignore` for what the agent must not read or touch
    (sign-in, payment, account areas, delete or cancel controls), `data-lb-secret` for secrets shown on screen,
-   `data-i18n-ignore` for text that must not be translated. Make actions buttons or forms, not links; label
-   fields and icon-only buttons. Standard ARIA
-   tabs need nothing; if the site's tabs are not standard ARIA tabs, mark each panel `data-lb-section="Name"` so
-   each one is learned on its own, and let the button that opens a panel point at it (`aria-controls="<panel id>"`,
-   or a same-page link `href="#<panel id>"`; `data-lb-section-open="Name"` only when it can do neither).
+   `data-i18n-ignore` for text that must not be translated. **Every form field where a visitor types personal
+   data gets `data-lb-secret`** — name, email, phone, address, message or notes, and any ID, bank or health
+   detail — in contact, booking, quote, order and sign-up forms alike (on each field, or once on the
+   `<form>`). Do this on every such field, not only on ones that look sensitive: without it, what the visitor
+   typed can reach the agent. With it, the agent sees the field's label and whether it is filled, never its
+   value. Passwords, card numbers and one-time codes are hidden already. Make actions buttons or forms, not
+   links; label fields and icon-only buttons. Standard ARIA tabs need nothing; if the site's tabs are not
+   standard ARIA tabs, mark each panel `data-lb-section="Name"` so each one is learned on its own, and let the
+   button that opens a panel point at it (`aria-controls="<panel id>"`, or a same-page link `href="#<panel id>"`;
+   `data-lb-section-open="Name"` only when it can do neither).
 3. `get_install_code` returns the tags for the site. Put them where the guide says, show the user the change
    and **ask before deploying**.
 4. Verify the domain yourself: `get_verification_steps`, put the proof into the code (the attribute on the
@@ -37,8 +42,9 @@ For questions about how LazyBit works, search the `lazybit-docs` server (`search
    choices in its `personalise` section — the chat's look, languages, the agent's name, instructions and
    suggested prompts, and the limits — with their current values. Offer only the choices it marks `available`
    (the plan and this connection decide); apply what the user picks with the tool each choice names, and nothing
-   else. The limits are starting values: say what they are and that the user may change or switch them off, but
-   change them only when asked. If the user keeps the defaults, the setup is finished; do not ask again.
+   else. The limits are starting values: say in plain words what each one limits and its value (never the raw
+   field names), and that the user may change or switch them off, but change them only when asked. If the user
+   keeps the defaults, the setup is finished; do not ask again.
 
 Deleting sites or the account, the own AI provider key, billing, plans and the team are done by the
 owner in the dashboard; tools that hit a plan limit say what is needed. If a tool you needed was missing or a

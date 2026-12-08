@@ -1,6 +1,6 @@
 {
   "name": "lazybit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
   "author": {
     "name": "LazyBit",
