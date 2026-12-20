@@ -2,13 +2,14 @@
   "name": "lazybit",
   "displayName": "LazyBit",
   "version": "0.1.3",
-  "description": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
+  "description": "Give your website an AI agent and run it from your coding agent: add your site, install LazyBit, switch the agent on, then tune its look, knowledge and behaviour just by asking. Website translation included.",
   "author": {
     "name": "LazyBit",
     "email": "support@lazybit.ai",
     "url": "https://lazybit.ai"
   },
   "homepage": "https://lazybit.ai/connect-ai",
+  "documentationUrl": "https://lazybit.ai/developers",
   "repository": "https://github.com/lazybit-ai/lazybit-plugin",
   "license": "MIT",
   "keywords": [
