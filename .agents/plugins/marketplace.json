@@ -1,0 +1,20 @@
+{
+  "name": "lazybit",
+  "interface": {
+    "displayName": "LazyBit"
+  },
+  "plugins": [
+    {
+      "name": "lazybit",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

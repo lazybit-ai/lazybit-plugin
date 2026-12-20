@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "lazybit",
-      "source": "./",
+      "source": "./plugins/lazybit",
       "description": "Set up LazyBit's AI agent and Translate on your website, tune them and read how visitors use them."
     }
   ]

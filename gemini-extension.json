@@ -1,6 +1,6 @@
 {
   "name": "lazybit",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Set up LazyBit's AI agent and Translate on your website from your agent.",
   "contextFileName": "AGENTS.md",
   "mcpServers": {

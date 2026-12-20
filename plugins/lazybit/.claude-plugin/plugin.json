@@ -1,7 +1,7 @@
 {
   "name": "lazybit",
   "displayName": "LazyBit",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Set up LazyBit on your website from your coding agent: add the site, put the AI agent and Translate tags into your code, verify the domain, switch everything on, then tune the agent, its knowledge base and the translation, and read how visitors use it.",
   "author": {
     "name": "LazyBit",
@@ -9,10 +9,6 @@
     "url": "https://lazybit.ai"
   },
   "homepage": "https://lazybit.ai/connect-ai",
-  "privacyPolicyUrl": "https://lazybit.ai/privacy",
-  "termsOfServiceUrl": "https://lazybit.ai/terms",
-  "supportUrl": "https://lazybit.ai/contact",
-  "icon": "./assets/icon.png",
   "repository": "https://github.com/lazybit-ai/lazybit-plugin",
   "license": "MIT",
   "keywords": [
@@ -26,6 +22,8 @@
     "rag",
     "mcp"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://lazybit.ai/contact",
+  "privacyPolicyUrl": "https://lazybit.ai/privacy",
+  "termsOfServiceUrl": "https://lazybit.ai/terms"
 }

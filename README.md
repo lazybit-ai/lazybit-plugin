@@ -101,4 +101,11 @@ the LazyBit dashboard. Every change your agent makes is listed there under **Act
 
 Docs: [Connect your AI](https://lazybit.ai/connect-ai) · Support: support@lazybit.ai
 
+## Repository layout
+
+The Claude plugin is the `plugins/lazybit/` folder (its own manifest, MCP config, README and a copy of the
+skills); `.claude-plugin/marketplace.json` points Claude Code at it. Codex, Cursor, Gemini CLI and Antigravity
+read the repository root. The skills are edited in `skills/` only; `sh scripts/sync-claude-plugin.sh` copies
+them into the Claude plugin.
+
 The plugin (this repository: manifests and skills) is MIT-licensed. The LazyBit service it connects to is not open source.
