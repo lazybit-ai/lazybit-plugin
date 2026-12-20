@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "lazybit": {
+      "url": "https://dashboard.lazybit.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dashboard.lazybit.ai/oauth/authorize",
+            "tokenUrl": "https://dashboard.lazybit.ai/oauth/token",
+            "registrationUrl": "https://dashboard.lazybit.ai/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

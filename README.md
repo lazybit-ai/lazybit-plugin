@@ -108,4 +108,7 @@ skills); `.claude-plugin/marketplace.json` points Claude Code at it. Codex, Curs
 read the repository root. The skills are edited in `skills/` only; `sh scripts/sync-claude-plugin.sh` copies
 them into the Claude plugin.
 
+The package for OpenAI's plugin directory (Codex and ChatGPT) is built from `openai/` and `skills/` with
+`sh scripts/build-codex-zip.sh` into `dist/`; see `openai/README.md`.
+
 The plugin (this repository: manifests and skills) is MIT-licensed. The LazyBit service it connects to is not open source.

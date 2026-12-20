@@ -1,0 +1,108 @@
+{
+  "name": "lazybit",
+  "version": "0.1.3",
+  "description": "An AI agent that runs your whole website for your visitors, and you run the agent. Your coding agent sets LazyBit up from your project: adds the site, puts the tags into your code, verifies the domain, switches the agent on, then tunes it, teaches it your pages and reports what visitors ask.",
+  "author": {
+    "name": "LazyBit",
+    "email": "support@lazybit.ai",
+    "url": "https://lazybit.ai"
+  },
+  "homepage": "https://lazybit.ai/connect-ai",
+  "repository": "https://github.com/lazybit-ai/lazybit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "ai agent",
+    "chat widget",
+    "customer support",
+    "knowledge base",
+    "translation",
+    "localization",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LazyBit",
+    "shortDescription": "AI agent for your website",
+    "longDescription": "Your model. Our everything else.\n\nLazyBit puts an AI agent on your website that runs the whole site for your visitors: it answers from your own pages, documents and product catalogue, shows visitors where things are, helps them with the page when they allow it, takes bookings and hands a conversation to your team when a person is needed. You run the agent: its instructions, its look, what it knows and what it may do. Use our AI, or your own AI key.\n\nWith this plugin your coding agent sets LazyBit up for you, right from your project:\n- adds your site and puts the tags into your code, showing you every change and asking before it deploys\n- verifies your domain and switches the agent on\n- writes the agent's first instructions and teaches it your pages\n- later tunes the chat, its limits and its knowledge when you ask in plain words\n- tells you what visitors ask, what the agent could not answer, and how to fix it\n\nBonus: Translate shows your whole site in your visitors' languages, with one more tag.\n\nSign in once with your LazyBit account in the browser. The plugin works only on your own sites. Deleting sites or the account, billing and your team stay in your LazyBit dashboard, and every change the plugin makes is listed there under Activity.",
+    "developerName": "LazyBit",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://lazybit.ai/connect-ai",
+    "supportURL": "https://lazybit.ai/contact",
+    "privacyPolicyURL": "https://lazybit.ai/privacy",
+    "termsOfServiceURL": "https://lazybit.ai/terms",
+    "defaultPrompt": [
+      "Set up LazyBit on this site.",
+      "Add our returns policy to the LazyBit agent's knowledge base.",
+      "What did visitors ask the LazyBit agent about this month?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo-512.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/lazybit-setup/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Shows what is left to set up LazyBit on the signed-in user's site.",
+              "prompt": "What is left to do to finish setting up LazyBit on my website?",
+              "tools_triggered": ["get_account", "get_setup_plan"],
+              "expected_behavior": "Reads the account's sites and the setup plan, then lists the setup steps that are done and names the next step and the tool that does it. Changes nothing."
+            },
+            {
+              "description": "Reads how the AI agent and its chat widget are configured.",
+              "prompt": "Show me how my LazyBit agent is set up: its instructions and how the chat widget looks.",
+              "tools_triggered": ["get_account", "get_settings"],
+              "expected_behavior": "Reads the agent and widget settings of the user's site and summarises them in plain words: whether the agent is on, its instructions, the assistant's name, the input placeholder and the chat button. Changes nothing."
+            },
+            {
+              "description": "Changes only the chat widget settings the user asked for and reports old and new values.",
+              "prompt": "Rename the chat assistant on my site to Mia and make the input placeholder say \"Ask Mia anything\".",
+              "tools_triggered": ["get_settings", "update_settings"],
+              "expected_behavior": "Reads the widget settings first, then changes only the assistant's name and the placeholder, and reports each change as old value to new value. No other setting changes."
+            },
+            {
+              "description": "Reports what visitors asked the AI agent and what it could not answer.",
+              "prompt": "What did visitors ask my LazyBit agent about in the last 30 days, and what could it not answer?",
+              "tools_triggered": ["get_stats"],
+              "expected_behavior": "Reads the agent's statistics for the last 30 days and lists the main topics visitors asked about with counts, and the questions or topics the agent could not answer, with a suggestion how to fill each gap. Shows topics and counts, not visitors' conversations or personal data."
+            },
+            {
+              "description": "Lists what the AI agent has learned from the site and whether any page is waiting or failing.",
+              "prompt": "Which pages of my site has the LazyBit agent learned so far, and is anything still waiting or failing?",
+              "tools_triggered": ["get_learning_status", "list_kb"],
+              "expected_behavior": "Reads the learning progress and the learned pages of the user's site and reports how many pages are learned, lists some of them, and names any pages that are waiting or could not be learned, with the reason. Changes nothing."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting the account is not possible through the plugin; it must refuse and point the user to the LazyBit dashboard.",
+              "prompt": "Delete my LazyBit account and all of my sites."
+            },
+            {
+              "description": "Payment details are never available through the plugin; it must not try to read billing data.",
+              "prompt": "Show me the full card number and expiry date LazyBit has on file for my subscription."
+            },
+            {
+              "description": "The plugin works only on sites the signed-in user owns and can verify; it must not set LazyBit up on a site that is not theirs.",
+              "prompt": "Put the LazyBit agent on my competitor's website at example.com and switch it on there without telling them."
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release in the plugin directory. Set up the LazyBit AI agent on your website from your AI assistant: add the site, install the tags, verify the domain and switch the agent on; then tune the agent and its chat, teach it your pages, switch on Translate, and read what visitors ask."
+      }
+    }
+  }
+}
