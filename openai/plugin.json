@@ -54,31 +54,31 @@
             {
               "description": "Shows what is left to set up LazyBit on the signed-in user's site.",
               "prompt": "What is left to do to finish setting up LazyBit on my website?",
-              "tools_triggered": ["get_account", "get_setup_plan"],
+              "tools_triggered": "get_account, get_setup_plan",
               "expected_behavior": "Reads the account's sites and the setup plan, then lists the setup steps that are done and names the next step and the tool that does it. Changes nothing."
             },
             {
               "description": "Reads how the AI agent and its chat widget are configured.",
               "prompt": "Show me how my LazyBit agent is set up: its instructions and how the chat widget looks.",
-              "tools_triggered": ["get_account", "get_settings"],
+              "tools_triggered": "get_account, get_settings",
               "expected_behavior": "Reads the agent and widget settings of the user's site and summarises them in plain words: whether the agent is on, its instructions, the assistant's name, the input placeholder and the chat button. Changes nothing."
             },
             {
               "description": "Changes only the chat widget settings the user asked for and reports old and new values.",
               "prompt": "Rename the chat assistant on my site to Mia and make the input placeholder say \"Ask Mia anything\".",
-              "tools_triggered": ["get_settings", "update_settings"],
+              "tools_triggered": "get_settings, update_settings",
               "expected_behavior": "Reads the widget settings first, then changes only the assistant's name and the placeholder, and reports each change as old value to new value. No other setting changes."
             },
             {
               "description": "Reports what visitors asked the AI agent and what it could not answer.",
               "prompt": "What did visitors ask my LazyBit agent about in the last 30 days, and what could it not answer?",
-              "tools_triggered": ["get_stats"],
+              "tools_triggered": "get_stats",
               "expected_behavior": "Reads the agent's statistics for the last 30 days and lists the main topics visitors asked about with counts, and the questions or topics the agent could not answer, with a suggestion how to fill each gap. Shows topics and counts, not visitors' conversations or personal data."
             },
             {
               "description": "Lists what the AI agent has learned from the site and whether any page is waiting or failing.",
               "prompt": "Which pages of my site has the LazyBit agent learned so far, and is anything still waiting or failing?",
-              "tools_triggered": ["get_learning_status", "list_kb"],
+              "tools_triggered": "get_learning_status, list_kb",
               "expected_behavior": "Reads the learning progress and the learned pages of the user's site and reports how many pages are learned, lists some of them, and names any pages that are waiting or could not be learned, with the reason. Changes nothing."
             }
           ],
